@@ -96,3 +96,15 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+## Ramas y entornos
+
+| Rama | Para qué | Entorno |
+|---|---|---|
+| `feat/*` | Desarrollo; sale de `preproduction` | Local |
+| `preproduction` | Pruebas antes de publicar | Supabase y Railway de staging |
+| `production` | Lo que usan los usuarios | Supabase de producción |
+
+Flujo: `feat/*` → `preproduction` → probar → `production`. No se hace commit directo en `production`.
+
+Las migraciones de `supabase/migrations/` se aplican primero en staging y, una vez probadas, en producción. Aplícalas antes de desplegar el código que las usa.

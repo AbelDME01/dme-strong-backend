@@ -63,6 +63,7 @@ async function bootstrap() {
       .addTag('exercises', 'Exercise library')
       .addTag('records', 'Personal records')
       .addTag('measurements', 'Body measurements')
+      .addTag('nutrition', 'Food diary and daily goals')
       .build();
 
     const document = SwaggerModule.createDocument(app, swaggerConfig);
