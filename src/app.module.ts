@@ -13,6 +13,7 @@ import { ExercisesModule } from './exercises/exercises.module';
 import { RecordsModule } from './records/records.module';
 import { MeasurementsModule } from './measurements/measurements.module';
 import { RoutinesModule } from './routines/routines.module';
+import { NutritionModule } from './nutrition/nutrition.module';
 
 @Module({
   imports: [
@@ -40,6 +41,7 @@ import { RoutinesModule } from './routines/routines.module';
     RecordsModule,
     MeasurementsModule,
     RoutinesModule,
+    NutritionModule,
   ],
   controllers: [AppController],
   providers: [

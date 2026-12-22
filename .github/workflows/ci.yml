@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main, 'feat/**']
+    branches: [main, preproduction, production, 'feat/**']
   pull_request:
-    branches: [main]
+    branches: [main, preproduction, production]
 
 jobs:
   lint-and-build:
